@@ -25,6 +25,7 @@ tar czf tinystories-demo.tar.gz demo/
 ```bash
 cd demo
 make          # compila ./run contra la glibc local (importante)
+./test-models.sh  # verifica los cuatro modelos y muestra tok/s
 ```
 
 Luego elegí la interfaz:
@@ -57,6 +58,20 @@ No uses el binario `run` compilado en Ubuntu moderno: suele fallar por versión 
 
 Cancelar al elegir el inicio vuelve al selector de modelos; no cierra el demo.
 
+## Comprobar el paquete
+
+`test-models.sh` ejecuta una inferencia corta y no interactiva de cada modelo.
+Es útil después de copiar el paquete a otra computadora:
+
+```bash
+./test-models.sh
+# Menos pasos para una comprobación rápida:
+STEPS=4 ./test-models.sh
+```
+
+El archivo [`models-manifest.json`](models-manifest.json) registra tamaños y
+hashes SHA-256 de los pesos y tokenizers distribuidos.
+
 ## Modelos incluidos
 
 | Archivo | Origen |
@@ -70,3 +85,6 @@ Cancelar al elegir el inicio vuelve al selector de modelos; no cierra el demo.
 
 - En la netbook del demo, `demo-ui.sh` es la experiencia pensada para público.
 - Los pesos `.bin` no van a git (ver `.gitignore`); sí el script y el código fuente.
+- Para distribuir el demo, publicá `tinystories-demo.tar.gz` como asset de una
+  [GitHub Release](https://github.com/mebordone/llama2.c/releases), no como
+  commit: así el clon del repositorio sigue liviano.
