@@ -1,0 +1,64 @@
+{
+  "format_version": 1,
+  "description": "Artifacts expected by the TinyStories demo pack. The release tarball contains these files under demo/models/.",
+  "models": [
+    {
+      "id": "en_260k",
+      "label": "TinyStories EN ~260K",
+      "model": {
+        "path": "models/en_260k.bin",
+        "bytes": 1056540,
+        "sha256": "b0a507e7ad0f626624f17112325e66691f9076d622e1d3274d103d00299f2696"
+      },
+      "tokenizer": {
+        "path": "models/en_260k_tok.bin",
+        "bytes": 6227,
+        "sha256": "037cb335abb25d1fa9e8ecae30ed2a3a8ace9302862ebcdc05d51a6bbb10c312"
+      },
+      "source": "https://huggingface.co/karpathy/tinyllamas"
+    },
+    {
+      "id": "es_260k",
+      "label": "TinyStories ES ~260K",
+      "model": {
+        "path": "models/es_260k.bin",
+        "bytes": 1056540,
+        "sha256": "020d3444141e8ecb1c2b5d194b183572bf499bdde0aaf612dd199dc0dadf7353"
+      },
+      "tokenizer": {
+        "path": "models/es_260k_tok.bin",
+        "bytes": 6255,
+        "sha256": "5a604453424fc90b2993d63d902ff3e6d1d4f1e45f78c6548ac5d6c1de58bb25"
+      }
+    },
+    {
+      "id": "en_15M",
+      "label": "TinyStories EN ~15M",
+      "model": {
+        "path": "models/en_15M.bin",
+        "bytes": 60816028,
+        "sha256": "cd590644d963867a2b6e5a1107f51fad663c41d79c149fbecbbb1f95fa81f49a"
+      },
+      "tokenizer": {
+        "path": "models/en_15M_tok.bin",
+        "bytes": 433869,
+        "sha256": "50a52ef822ee9e83de5ce9d0be0a025a773d019437f58b5ff9dcafb063ece361"
+      },
+      "source": "https://huggingface.co/karpathy/tinyllamas"
+    },
+    {
+      "id": "es_15M",
+      "label": "TinyStories ES ~7.2M",
+      "model": {
+        "path": "models/es_15M.bin",
+        "bytes": 28670620,
+        "sha256": "95eb8270df8d236e8c3b2f56dbc55408e48815def3ae9ffecd6e34e3f8332836"
+      },
+      "tokenizer": {
+        "path": "models/es_15M_tok.bin",
+        "bytes": 55577,
+        "sha256": "0c59c01c9ca4c325aba736d1cdd919f9a9ad85539cf38d1ec10442b9411c4776"
+      }
+    }
+  ]
+}

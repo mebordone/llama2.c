@@ -49,7 +49,7 @@ copy "$ROOT/data/tok4096.bin"            "$MODELS/es_15M_tok.bin"
 echo "==> Embebiendo run.c"
 cp -f "$ROOT/run.c" "$DEMO/run.c"
 
-chmod +x "$DEMO/demo.sh" "$DEMO/prepare_pack.sh" 2>/dev/null || true
+chmod +x "$DEMO/demo.sh" "$DEMO/demo-ui.sh" "$DEMO/test-models.sh" "$DEMO/prepare_pack.sh" 2>/dev/null || true
 
 echo "==> Listo. Contenido de models/:"
 ls -lh "$MODELS"/*.bin
@@ -58,6 +58,7 @@ cat <<EOF
 
 Siguiente:
   cd demo && make && ./demo.sh
+  ./test-models.sh  # comprobación no interactiva de los cuatro modelos
 
 Para la netbook:
   tar czf tinystories-demo.tar.gz -C "$(dirname "$DEMO")" "$(basename "$DEMO")"
