@@ -1,5 +1,37 @@
 ## llama2.c
 
+> [!IMPORTANT]
+> ## TinyStories en español — fork experimental
+>
+> Este fork agrega una réplica de TinyStories en español sobre `llama2.c`: dos
+> modelos entrenados localmente, un corpus sintético de 100k cuentos, scripts
+> reproducibles y un demo offline para computadoras de bajos recursos.
+>
+> **Para preparar el paquete en la máquina de entrenamiento** (donde están los
+> pesos locales):
+>
+> ```bash
+> ./demo/prepare_pack.sh
+> tar czf tinystories-demo.tar.gz demo/
+> ```
+>
+> Para probarlo en otra computadora, descargá `tinystories-demo.tar.gz` de
+> una [GitHub Release](https://github.com/mebordone/llama2.c/releases), extraelo
+> y ejecutá `cd demo && make && ./demo-ui.sh`.
+>
+> `demo-ui.sh` usa whiptail; `demo.sh` es la versión portable, solo Bash.
+> El demo permite comparar cuatro modelos: inglés/español × chico/grande, sin
+> conexión a Internet una vez descargado el paquete.
+>
+> - [Informe del experimento y reproducibilidad](doc/informe_tinystories_es.md)
+> - [Guía del demo para netbooks](demo/README.md)
+> - [Artefactos y métricas de ciencia abierta](doc/open_science/README.md)
+> - [README original de Karpathy](https://github.com/karpathy/llama2.c#readme)
+>
+> Para reproducir el pipeline completo, consultá los scripts en `scripts/` y
+> el informe. Generar el corpus original tomó ~35 h y el entrenamiento requiere
+> GPU CUDA.
+
 <p align="center">
   <img src="assets/llama_cute.jpg" width="300" height="300" alt="Cute Llama">
 </p>
